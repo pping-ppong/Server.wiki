@@ -1,6 +1,6 @@
 # QueryDsl을 이용한 성능 개선기
 
-## Why : 왜 개선이 필요한가?
+## 1. 왜 개선이 필요한가?
 
 ### 💬 앱 특성 상 조회, 수정이 빈번하다!
 
@@ -67,7 +67,7 @@ _위의 내용은 친구 신청에서만 사용하는 쿼리들은 아니며, �
 사실 해당 조건의 데이터가 존재하는지 확인 하기 위해 exists 쿼리가 필요를 사용하면 되는데, 연관관계가 복잡해지는 순간 exists쿼리는 사용할 수 없어진다.   
 (그렇기 때문에 @Query를 통해 복잡한 쿼리를 작성하였던 것이다.)
 
-## How : 어떻게 개선했는가?
+## 2. 어떻게 개선했는가?
 
 일단 count() 메서드의 문제점을 파악해보자.
 
@@ -152,7 +152,7 @@ public boolean isFriend(Long loginUserId, Long searchedUserId) {
 ```
 해당 코드는 fetchCount() 메서드를 사용하여 결과 집합의 크기를 확인하고 있다. 
 
-<img width="945" alt="스크린샷 2023-04-20 오전 3 42 04" src="https://user-images.githubusercontent.com/97823928/233170080-918222ce-503c-45cf-be38-a0280bf091eb.png">
+<img width="800" alt="스크린샷 2023-04-20 오전 3 42 04" src="https://user-images.githubusercontent.com/97823928/233170080-918222ce-503c-45cf-be38-a0280bf091eb.png">
 
 따라서 531ms 시간이 소요되었다. 하지만 결과 집합의 크기가 1보다 큰지 여부만 필요하다면, fetchFirst()를 사용하는 것이 더욱 효율적일 것이라는 판단을 하였고, 다음과 같이 코드를 수정하였다.
 
@@ -168,7 +168,7 @@ public boolean isFriend(Long loginUserId, Long searchedUserId) {
 }
 ```
  
-<img width="944" alt="스크린샷 2023-04-20 오전 3 41 19" src="https://user-images.githubusercontent.com/97823928/233169927-a0c6b119-0455-449b-aa1a-577dea4983b7.png"> 
+<img width="800" alt="스크린샷 2023-04-20 오전 3 41 19" src="https://user-images.githubusercontent.com/97823928/233169927-a0c6b119-0455-449b-aa1a-577dea4983b7.png"> 
 
 사진을 보면 471ms 시간이 소요된 것을 볼 수 있다. 어느정도 성능개선이 된 것을 확인할 수 있었다.
 
