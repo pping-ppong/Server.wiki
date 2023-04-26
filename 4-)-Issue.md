@@ -1,6 +1,4 @@
-## Issue 
-
-핑퐁을 개발하면서 고민하고, 해결했던 문제들을 기록합니다.
+</br>
 
 * [QueryDsl을 이용해 조회 성능 개선하기 ](https://github.com/pping-ppong/Server/issues/1)  <img src="https://img.shields.io/badge/Done-EF2D5E?style=flate&logo=Done&logoColor=white">
 
