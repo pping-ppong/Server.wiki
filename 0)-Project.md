@@ -11,6 +11,9 @@
 ```테스트```
 * Mockito Framework를 활용하여 테스트 코드를 작성합니다.
 
+```성능```
+* 여러가지 방법을 고민하고, 구현해보며 성능테스트를 진행합니다.
+
 ## 2. ERD
 
 <img width="655" alt="스크린샷 2023-04-24 오후 6 58 46" src="https://user-images.githubusercontent.com/97823928/233964372-b88f5196-1afd-4dc9-92e0-6680c39517d4.png">
