@@ -14,12 +14,10 @@
 
 * [알림 서비스 구현기 - Redis or MongoDB?](https://github.com/pping-ppong/Server/issues/7) <img src="https://img.shields.io/badge/Done-EF2D5E?style=flate&logo=Done&logoColor=white">
 
-* [FCM을 사용하여 푸시알림 구현 - 비동기 처리](https://github.com/pping-ppong/Server/issues/8)
+* [테스트를 하고, 커버리지를 유지하며 느낀 것들](https://github.com/pping-ppong/Server/issues/8) <img src="https://img.shields.io/badge/Done-EF2D5E?style=flate&logo=Done&logoColor=white">
 
-* [Lambda를 이용한 이미지 리사이징](https://github.com/pping-ppong/Server/issues/9)
+* [FCM을 사용하여 푸시알림 구현 - 비동기 처리](https://github.com/pping-ppong/Server/issues/9)
+
+* [Lambda를 이용한 이미지 리사이징](https://github.com/pping-ppong/Server/issues/10)
 
 * [Jenkins와 Docker를 이용한 CI/CD](https://github.com/pping-ppong/Server/issues/10)
-
-* [TDD 적용기](https://github.com/pping-ppong/Server/issues/11)
-
-* [Jacoco를 통해 테스트 커버리지 측정하기](https://github.com/pping-ppong/Server/issues/12)
